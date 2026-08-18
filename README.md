@@ -1,12 +1,10 @@
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                                 HEADER                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- HEADER -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=200&section=header&text=Tushankar%20Saha&fontSize=48&fontColor=ffffff&fontAlignY=34&desc=Full-Stack%20Software%20Engineer&descAlignY=55&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=200&section=header&text=Tushankar%20Saha&fontSize=48&fontColor=ffffff&fontAlignY=34&desc=Full-Stack%20Software%20Engineer&descAlignY=55&descSize=18&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/Tushankar">
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Web+%7C+Mobile+%7C+Backend+Engineering;React+%7C+Next.js+%7C+React+Native;Node.js+%7C+Spring+Boot+%7C+TypeScript;Building+Production-Grade+Software;Turning+Ideas+Into+Shipped+Products" alt="Typing SVG" />
@@ -14,25 +12,41 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Tushankar&label=Profile%20Views&color=1e3a8a&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/Tushankar?label=Followers&style=flat-square&color=1e3a8a" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=Tushankar&label=Profile%20Views&color=1e3a8a&style=flat-square" alt="Profile Views" />&nbsp;
+<img src="https://img.shields.io/github/followers/Tushankar?label=Followers&style=flat-square&color=1e3a8a" alt="Followers" />&nbsp;
 <img src="https://img.shields.io/github/stars/Tushankar?label=Stars&style=flat-square&color=1e3a8a" alt="Stars" />
+
+<br/><br/>
+
+<!-- ─────────────────────────────  NAVIGATION  ───────────────────────────── -->
+
+<a href="#about-me"><img src="https://img.shields.io/badge/01-ABOUT-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/02-STACK-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
+<a href="#engineering-skills"><img src="https://img.shields.io/badge/03-SKILLS-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
+<a href="#featured-work"><img src="https://img.shields.io/badge/04-WORK-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
+
+<a href="#project-experience"><img src="https://img.shields.io/badge/05-EXPERIENCE-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
+<a href="#how-i-build"><img src="https://img.shields.io/badge/06-ARCHITECTURE-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
+<a href="#github-metrics"><img src="https://img.shields.io/badge/07-METRICS-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
+<a href="#connect-with-me"><img src="https://img.shields.io/badge/08-CONNECT-0f172a?style=for-the-badge&labelColor=1e3a8a" /></a>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- ABOUT -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                                 ABOUT                                   -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## About Me
 
 I'm a **Full-Stack Software Engineer** focused on building scalable, production-ready applications across **web, mobile, backend systems, cloud infrastructure, and AI-powered solutions**.
 
 I work across the complete development lifecycle — from designing databases and APIs to building modern interfaces, integrating third-party services, implementing real-time functionality, and deploying applications to production.
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
 ```text
 role:       Full-Stack Software Engineer
@@ -46,7 +60,10 @@ ai/ml:      LLMs · RAG · Computer Vision · TensorFlow
 approach:   Build → Ship → Measure → Improve
 ```
 
-### What I Bring
+</td>
+<td width="50%" valign="top">
+
+**What I Bring**
 
 * 🚀 **Full-Stack Development** — frontend, backend, database and deployment
 * 📱 **Mobile Development** — cross-platform applications with React Native
@@ -59,125 +76,97 @@ approach:   Build → Ship → Measure → Improve
 * 💳 **Payment Systems** — Stripe and transaction workflows
 * 🔗 **Third-Party Integrations** — Twilio, Google Maps, Firebase, Calendly and more
 
----
+</td>
+</tr>
+</table>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<br/>
 
-<!-- TECH STACK -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                               TECH STACK                                -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## Tech Stack
 
-### Languages
+<table width="100%">
+<tr>
+<td width="24%" valign="middle"><b>Languages</b></td>
+<td width="76%" valign="middle">
+<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,cpp,c&theme=dark&perline=7" />
+</td>
+</tr>
 
-<div align="center">
+<tr>
+<td valign="middle"><b>Frontend</b></td>
+<td valign="middle">
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,vite&theme=dark&perline=7" />
+</td>
+</tr>
 
-<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,cpp,c" />
+<tr>
+<td valign="middle"><b>Mobile Development</b></td>
+<td valign="middle">
+<img src="https://skillicons.dev/icons?i=react,android,apple&theme=dark&perline=7" />
+<br/>
+<sub><b>React Native · Android · iOS · Cross-Platform Development</b></sub>
+</td>
+</tr>
 
-</div>
+<tr>
+<td valign="middle"><b>Backend &amp; APIs</b></td>
+<td valign="middle">
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,java,postman&theme=dark&perline=7" />
+<br/>
+<sub><b>Node.js · Express.js · Spring Boot · REST APIs · WebSockets · Socket.io</b></sub>
+</td>
+</tr>
+
+<tr>
+<td valign="middle"><b>Databases &amp; Services</b></td>
+<td valign="middle">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,redis&theme=dark&perline=7" />
+</td>
+</tr>
+
+<tr>
+<td valign="middle"><b>Cloud &amp; DevOps</b></td>
+<td valign="middle">
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,github,git,vercel,netlify&theme=dark&perline=7" />
+<br/>
+<sub><b>AWS EC2 · S3 · CloudFront · Route 53 · Nginx · SSL · CI/CD</b></sub>
+</td>
+</tr>
+
+<tr>
+<td valign="middle"><b>AI / ML</b></td>
+<td valign="middle">
+<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark&perline=7" />
+<br/>
+<sub><b>LLM APIs · Gemini · OpenRouter · RAG · Computer Vision · TensorFlow · TFLite</b></sub>
+</td>
+</tr>
+
+<tr>
+<td valign="middle"><b>Tools &amp; Workflow</b></td>
+<td valign="middle">
+<img src="https://skillicons.dev/icons?i=vscode,figma,github,git,postman,npm&theme=dark&perline=7" />
+</td>
+</tr>
+</table>
 
 <br/>
 
-### Frontend
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,vite" />
-
-</div>
-
-<br/>
-
-### Mobile Development
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,android,apple" />
-
-</div>
-
-<p align="center">
-<strong>React Native · Android · iOS · Cross-Platform Development</strong>
-</p>
-
-<br/>
-
-### Backend & APIs
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,java,postman" />
-
-</div>
-
-<p align="center">
-<strong>Node.js · Express.js · Spring Boot · REST APIs · WebSockets · Socket.io</strong>
-</p>
-
-<br/>
-
-### Databases & Backend Services
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,redis" />
-
-</div>
-
-<br/>
-
-### Cloud & DevOps
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,docker,nginx,github,git,vercel,netlify" />
-
-</div>
-
-<p align="center">
-<strong>AWS EC2 · S3 · CloudFront · Route 53 · Nginx · SSL · CI/CD</strong>
-</p>
-
-<br/>
-
-### AI / ML
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow" />
-
-</div>
-
-<p align="center">
-<strong>LLM APIs · Gemini · OpenRouter · RAG · Computer Vision · TensorFlow · TFLite</strong>
-</p>
-
-<br/>
-
-### Tools & Workflow
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=vscode,figma,github,git,postman,npm" />
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- ENGINEERING SKILLS -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                           ENGINEERING SKILLS                            -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## Engineering Skills
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Web Development
+#### 🌐 &nbsp;Web Development
 
 * React.js
 * Next.js
@@ -192,10 +181,9 @@ approach:   Build → Ship → Measure → Improve
 * Performance Optimization
 
 </td>
-
 <td width="50%" valign="top">
 
-### 📱 Mobile Development
+#### 📱 &nbsp;Mobile Development
 
 * React Native
 * Android
@@ -213,7 +201,7 @@ approach:   Build → Ship → Measure → Improve
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ Backend Development
+#### ⚙️ &nbsp;Backend Development
 
 * Node.js
 * Express.js
@@ -228,10 +216,9 @@ approach:   Build → Ship → Measure → Improve
 * API Integrations
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🗄️ Data & Infrastructure
+#### 🗄️ &nbsp;Data & Infrastructure
 
 * MongoDB
 * MySQL
@@ -251,7 +238,7 @@ approach:   Build → Ship → Measure → Improve
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI & Machine Learning
+#### 🤖 &nbsp;AI & Machine Learning
 
 * LLM Integrations
 * Gemini
@@ -265,10 +252,9 @@ approach:   Build → Ship → Measure → Improve
 * AI-powered Features
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🔗 Integrations
+#### 🔗 &nbsp;Integrations
 
 * Stripe
 * Twilio
@@ -286,51 +272,56 @@ approach:   Build → Ship → Measure → Improve
 </tr>
 </table>
 
----
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- FEATURED WORK -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                             FEATURED WORK                               -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## Featured Work
 
-<div align="center">
-
+<table width="100%">
+<tr>
+<td width="50%" align="center">
 <a href="https://github.com/Tushankar/REPO_ONE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_ONE&theme=tokyonight&hide_border=true&border_radius=8" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_ONE&theme=tokyonight&hide_border=true&border_radius=8" width="100%" />
 </a>
-
+</td>
+<td width="50%" align="center">
 <a href="https://github.com/Tushankar/REPO_TWO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_TWO&theme=tokyonight&hide_border=true&border_radius=8" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_TWO&theme=tokyonight&hide_border=true&border_radius=8" width="100%" />
 </a>
-
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 <a href="https://github.com/Tushankar/REPO_THREE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_THREE&theme=tokyonight&hide_border=true&border_radius=8" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_THREE&theme=tokyonight&hide_border=true&border_radius=8" width="100%" />
 </a>
-
+</td>
+<td width="50%" align="center">
 <a href="https://github.com/Tushankar/REPO_FOUR">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_FOUR&theme=tokyonight&hide_border=true&border_radius=8" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Tushankar&repo=REPO_FOUR&theme=tokyonight&hide_border=true&border_radius=8" width="100%" />
 </a>
-
-</div>
-
-<br/>
+</td>
+</tr>
+</table>
 
 > Replace `REPO_ONE` → `REPO_FOUR` with your strongest public repositories.
 
----
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- PROJECT EXPERIENCE -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                           PROJECT EXPERIENCE                            -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## Project Experience
 
-### 💼 Business & SaaS Platforms
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+#### 💼 &nbsp;Business & SaaS Platforms
 
 Experience building production systems for:
 
@@ -345,7 +336,10 @@ Experience building production systems for:
 * Event Management Platforms
 * Admin & Analytics Dashboards
 
-### 🤖 AI & Automation
+</td>
+<td width="50%" valign="top">
+
+#### 🤖 &nbsp;AI & Automation
 
 Worked on:
 
@@ -360,7 +354,13 @@ Worked on:
 * TensorFlow / TFLite models
 * AI-assisted business workflows
 
-### 📱 Mobile Applications
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+#### 📱 &nbsp;Mobile Applications
 
 Built and worked with:
 
@@ -372,7 +372,10 @@ Built and worked with:
 * Mobile dashboards
 * Backend-connected mobile applications
 
-### 💳 Payments & Commerce
+</td>
+<td width="50%" valign="top">
+
+#### 💳 &nbsp;Payments & Commerce
 
 Implemented:
 
@@ -385,27 +388,27 @@ Implemented:
 * POS functionality
 * Inventory management
 
-### 📡 Communication & Real-Time Systems
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+#### 📡 &nbsp;Communication & Real-Time Systems
 
 Experience with:
 
-* Twilio SMS
-* WhatsApp integrations
-* Voice calling
-* Twilio Voice SDK
-* Socket.io
-* WebSockets
-* IMAP email handling
-* SMTP email systems
-* Automated notifications
+Twilio SMS &nbsp;·&nbsp; WhatsApp integrations &nbsp;·&nbsp; Voice calling &nbsp;·&nbsp; Twilio Voice SDK &nbsp;·&nbsp; Socket.io &nbsp;·&nbsp; WebSockets &nbsp;·&nbsp; IMAP email handling &nbsp;·&nbsp; SMTP email systems &nbsp;·&nbsp; Automated notifications
 
----
+</td>
+</tr>
+</table>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<br/>
 
-<!-- ARCHITECTURE -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                              ARCHITECTURE                               -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## How I Build
 
@@ -463,100 +466,117 @@ Experience with:
                          └──────────────────────┘
 ```
 
----
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- DEVELOPMENT PHILOSOPHY -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                         DEVELOPMENT PHILOSOPHY                          -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## Development Philosophy
 
 > **Build simple. Ship fast. Scale when necessary.**
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
 * 🎯 Solve the actual problem before optimizing the solution
 * 🧱 Prefer maintainable architecture over unnecessary abstraction
 * 🔍 Write code that the next developer can understand
 * 🚀 Ship working software instead of endlessly polishing locally
+
+</td>
+<td width="50%" valign="top">
+
 * 🔐 Treat security and reliability as part of development
 * 📈 Design systems with scalability in mind
 * 🧩 Build reusable components where reuse provides real value
 
----
+</td>
+</tr>
+</table>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<br/>
 
-<!-- GITHUB METRICS -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                             GITHUB METRICS                              -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## GitHub Metrics
 
-<div align="center">
-
+<table width="100%">
+<tr>
+<td width="50%" align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Tushankar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=8&rank_icon=github" height="180" />
-
+</td>
+<td width="50%" align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tushankar&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&border_radius=8" height="180" />
+</td>
+</tr>
+</table>
 
-<br/><br/>
+<div align="center">
 
 <img src="https://nirzak-streak-stats.vercel.app/?user=Tushankar&theme=tokyonight&hide_border=true&border_radius=8" width="65%" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tushankar&theme=tokyo-night&hide_border=true&area=true&radius=8" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tushankar&theme=tokyo-night&hide_border=true&area=true&radius=8" width="98%" />
 
 </div>
 
----
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- ACHIEVEMENTS -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                             ACHIEVEMENTS                                -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Tushankar&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" width="95%" />
+<img src="https://github-profile-trophy.vercel.app/?username=Tushankar&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" width="98%" />
 
 </div>
 
----
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- CURRENTLY -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                               CURRENTLY                                 -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## Currently
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-|    | Focus                                             |
-| -- | ------------------------------------------------- |
+| | Focus |
+|:--:|:--|
 | 🔭 | Building production-grade full-stack applications |
-| 🌐 | Web applications with React & Next.js             |
-| 📱 | Mobile applications with React Native             |
-| ⚙️ | Backend systems with Node.js & Spring Boot        |
-| 🤖 | AI Engineering, LLMs & RAG                        |
-| ☁️ | AWS & cloud infrastructure                        |
-| 📚 | System Design & scalable architecture             |
-| 🤝 | Open to interesting engineering problems          |
+| 🌐 | Web applications with React & Next.js |
+| 📱 | Mobile applications with React Native |
+| ⚙️ | Backend systems with Node.js & Spring Boot |
 
-</div>
+</td>
+<td width="50%" valign="top">
 
----
+| | Focus |
+|:--:|:--|
+| 🤖 | AI Engineering, LLMs & RAG |
+| ☁️ | AWS & cloud infrastructure |
+| 📚 | System Design & scalable architecture |
+| 🤝 | Open to interesting engineering problems |
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+</td>
+</tr>
+</table>
 
-<!-- CONNECT -->
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                                CONNECT                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 ## Connect With Me
 
@@ -565,39 +585,20 @@ Experience with:
 <a href="https://linkedin.com/in/YOUR_HANDLE">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:YOUR_EMAIL">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
 <a href="https://YOUR_PORTFOLIO">
   <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-
 <a href="https://github.com/Tushankar">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</div>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 <i>Building products. Solving problems. Shipping software.</i>
 
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- FOOTER -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:0f172a,100:1e3a8a&height=120&section=footer" width="100%" />
 
 </div>
